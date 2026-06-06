@@ -12,9 +12,9 @@ Thumbs.db
 
 .env
 
+data/raw/
 data/processed/
-
-models/
+data/features/
 
 .vscode/
 .idea/
