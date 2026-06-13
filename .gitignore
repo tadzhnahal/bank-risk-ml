@@ -1,19 +1,24 @@
-__pycache__/
-*.py[cod]
-*.pyo
-
+# Локальное виртуальное окружение - никогда не пушим
 .venv/
 venv/
+env/
 
+# Python-мусор
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
 .ipynb_checkpoints/
+*.ipynb_checkpoints
 
-.DS_Store
-Thumbs.db
-
-.env
-
-data/raw/
-data/features/
-
+# IDE и системное
 .vscode/
 .idea/
+*.swp
+.DS_Store
+
+# Raw данные не пушим - они скачиваются автоматически
+# из github release v1.0 при первом запуске блока 1.
+# В гите лежат только processed/features/models артефакты.
+data/raw/
